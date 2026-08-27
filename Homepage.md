@@ -1,6 +1,5 @@
 # Roadmap
-- Bring ucodes (WDC Boss/Zboss, Factor5, Turbo3D) back from upstream
-- Fix accuracy in timings for games like Taz Express
+- Bring ucodes (Factor5, Turbo3D) back from upstream
 - Rice_GX to get Framebuffer
 - Fix CPU Framebuffer/writebacks for glN64
 - Fix hi-res texture packs to allow multiple and an option prompt whether to use them or not
