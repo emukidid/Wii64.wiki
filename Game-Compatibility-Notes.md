@@ -15,3 +15,5 @@ Some games work best under one plugin, or with specific settings. These games ar
 | LoZ: MM | glN64 | Pictograph works. Enable Framebuffer for Lens of Truth, motion blur. |
 | Perfect Dark | glN64 | Enable framebuffer for CamSpy, Night Vision, Motion blur |
 | Vigilante 8/2nd offence | glN64 | Enable framebuffer textures, there's a blank screen before you go in game, just press A to get through it |
+
+Note about flickering games in Rice: Look in the RiceVideoLinux.ini in the wii64 directory and update it to have ScreenUpdateSetting=4 under the game entry you're trying to emulate. (also make an issue so I can add it to the .ini in the repo!)
